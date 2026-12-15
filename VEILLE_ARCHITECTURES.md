@@ -21,6 +21,6 @@ Tendance, saisonnalités, bruit, ruptures, variables externes disponibles : ce q
 | Membre du binôme | Architecture | Pourquoi, au regard de nos séries et de nos contraintes |
 |---|---|---|
 | Sadi | n-hits | entrainement modéré, gestion des variables externes, quantité de donnée correspond à notre base |
-| Alexandre | tft | |
+| Alexandre | LightGBM | |
 
 
