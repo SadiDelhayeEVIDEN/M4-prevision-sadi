@@ -10,3 +10,5 @@ ipykernel==6.29.5
 # N-HiTS (Sadi) : installer après torch, sinon pip remplace torch et pandas
 neuralforecast==3.1.9
 # Le modèle de fondation (tâche 10) s'installe de préférence dans son propre environnement.
+# Chronos-2 : installé dans le même .venv, car il ne change aucune version ci-dessus (vérifié avec pip --dry-run)
+chronos-forecasting==3.0.0
