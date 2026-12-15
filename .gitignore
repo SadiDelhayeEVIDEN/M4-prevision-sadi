@@ -1,3 +1,5 @@
 .venv
 sujet.md
 CLAUDE.md
+# Modèles entraînés (régénérés par 01_modele.ipynb)
+modeles/

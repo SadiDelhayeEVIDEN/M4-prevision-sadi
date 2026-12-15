@@ -7,4 +7,6 @@ ipykernel==6.29.5
 # PyTorch, version processeur seul (plus légère) :
 #   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
 # La bibliothèque de l'architecture retenue (tâche 2) s'ajoute ici, avec sa version.
+# N-HiTS (Sadi) : installer après torch, sinon pip remplace torch et pandas
+neuralforecast==3.1.9
 # Le modèle de fondation (tâche 10) s'installe de préférence dans son propre environnement.
